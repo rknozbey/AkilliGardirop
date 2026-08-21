@@ -48,7 +48,7 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-center p-4">
+    <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-center p-4 text-[20px]">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-xl p-8">
         <h1 className="text-3xl font-bold text-center text-indigo-600 mb-2">Akıllı Gardırop</h1>
         <p className="text-center text-gray-500 mb-8">Hava durumuna göre günlük kombinini bul</p>
@@ -56,7 +56,7 @@ function App() {
         <button 
           onClick={kombinOner}
           disabled={yukleniyor}
-          className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-xl transition duration-300 disabled:opacity-50"
+          className="w-full h-[50px] bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-xl transition duration-300 disabled:opacity-50"
         >
           {yukleniyor ? "Kombin Hazırlanıyor..." : "👗 Bugün Ne Giysem? 👕"}
         </button>
